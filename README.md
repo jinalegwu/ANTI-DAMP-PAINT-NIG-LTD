@@ -6,7 +6,7 @@ ANTI DAMP PAINT NIG LTD is a premium paint manufacturing company specializing in
 ## Our Products
 
 ### 🏆 ADC20 - Anti-Damp Coating 20
-- Entry-level anti-dampness paint solution
+- Solid-level anti-dampness paint solution
 - Ideal for residential applications
 - Effective moisture barrier
 - Cost-effective solution

@@ -30,59 +30,20 @@ ANTI DAMP PAINT NIG LTD is a premium paint manufacturing company specializing in
 - Tropical regions worldwide
 
 ## 🛠 Technology Stack
-- **Frontend**: React.js, JavaScript (ES6+), CSS3
-- **Backend**: Python (Flask/Django)
-- **Database**: PostgreSQL/MongoDB
-- **Hosting**: Cloud-based (AWS/Heroku/DigitalOcean)
-- **Additional**: Responsive design, Mobile-first approach
+- **Website**: Static HTML and CSS
+- **Hosting**: GitHub Pages
+- **Domain**: `www.antidamppaint.com`
 
 ## 📋 Project Status
-🔄 **In Development** - MVP Phase
+🔄 **Website MVP** - Initial public landing page; product information and contact details should be confirmed by the company.
 
 ## Getting Started
 
-### Prerequisites
-- Node.js & npm
-- Python 3.8+
-- Git
+The website is served from the repository root by GitHub Pages. Edit `index.html` and `styles.css`; changes pushed to `main` are published automatically.
 
-### Installation
-```bash
-# Clone the repository
-git clone https://github.com/jinalegwu/ANTI-DAMP-PAINT-NIG-LTD.git
-cd ANTI-DAMP-PAINT-NIG-LTD
+### Custom domain DNS
 
-# Frontend setup
-cd frontend
-npm install
-npm start
-
-# Backend setup (in another terminal)
-cd backend
-pip install -r requirements.txt
-python manage.py runserver
-```
-
-## 📁 Project Structure
-```
-ANTI-DAMP-PAINT-NIG-LTD/
-├── frontend/                 # React.js application
-│   ├── public/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   ├── styles/
-│   │   └── App.js
-│   └── package.json
-├── backend/                  # Python backend
-│   ├── app/
-│   ├── config/
-│   ├── requirements.txt
-│   └── manage.py
-├── docs/                     # Documentation
-├── tests/                    # Test suites
-└── README.md
-```
+In Hostinger's DNS zone for `antidamppaint.com`, point `www` to `jinalegwu.github.io` with a CNAME record. To make the root domain work too, add these A records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`. Remove conflicting records, allow DNS to propagate, then enable HTTPS in the repository's Pages settings.
 
 ## 🚀 Launch Phases
 

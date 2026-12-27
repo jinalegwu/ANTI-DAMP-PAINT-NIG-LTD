@@ -115,14 +115,14 @@ ANTI-DAMP-PAINT-NIG-LTD/
 ## 📞 Contact
 - **Company**: ANTI DAMP PAINT NIG LTD
 - **Email**: [contact@antidamppaint.com]
-- **Phone**: [Company Phone]
-- **Location**: [Headquarters Location]
+- **Phone**: [+234701551]
+- **Location**: Plot 570, First Gate Apo, Abuja]
 
 ## 📄 License
 [Add License Type]
 
 ## 👨‍💻 Contributors
-- Lead Developer: [Your Name]
+- Lead Developer: JIMMY INALEGWU]
 
 ---
 

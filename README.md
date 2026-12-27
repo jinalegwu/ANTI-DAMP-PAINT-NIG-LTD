@@ -39,7 +39,7 @@ ANTI DAMP PAINT NIG LTD is a premium paint manufacturing company specializing in
 
 ## Getting Started
 
-The website is served from the repository root by GitHub Pages. Edit `index.html` and `styles.css`; changes pushed to `main` are published automatically.
+The website is served from the repository root by GitHub Pages. In the repository, open **Settings → Pages** and choose **GitHub Actions** as the build and deployment source. After Pages is enabled, pushes to `main` deploy automatically through `.github/workflows/pages.yml`. The repository's Pages setting must be enabled by an account with the required GitHub permissions.
 
 ### Custom domain DNS
 

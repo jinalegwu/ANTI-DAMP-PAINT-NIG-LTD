@@ -29,6 +29,29 @@
         <h1>Make room for<br><span>lasting comfort.</span></h1>
         <p class="hero-copy">Discover anti-damp coating solutions designed for homes and businesses in tropical and subtropical climates.</p>
         <a class="button button-light" href="#products">Explore our coatings <span aria-hidden="true">↓</span></a>
+        <div class="hero-ticker">
+          <p class="visually-hidden">ORIGINAL ANTI-DAMPNESS · PURE WALL CURING · ANTI-EFFLORESCENCE</p>
+          <div class="ticker-window" aria-hidden="true">
+            <div class="ticker-track">
+              <div class="ticker-sequence">
+                <span class="ticker-message">ORIGINAL ANTI-DAMPNESS</span>
+                <span class="ticker-separator">✳</span>
+                <span class="ticker-message">PURE WALL CURING</span>
+                <span class="ticker-separator">✳</span>
+                <span class="ticker-message">ANTI-EFFLORESCENCE</span>
+                <span class="ticker-separator">✳</span>
+              </div>
+              <div class="ticker-sequence">
+                <span class="ticker-message">ORIGINAL ANTI-DAMPNESS</span>
+                <span class="ticker-separator">✳</span>
+                <span class="ticker-message">PURE WALL CURING</span>
+                <span class="ticker-separator">✳</span>
+                <span class="ticker-message">ANTI-EFFLORESCENCE</span>
+                <span class="ticker-separator">✳</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
       <div class="hero-art" role="img" aria-label="Abstract illustration of a protected wall and home">
         <div class="sun"></div>
@@ -118,6 +141,16 @@
     <span class="copyright">© <span id="year">2026</span> ANTI DAMP PAINT NIG LTD</span>
   </footer>
   <script>
+    document.querySelectorAll(".ticker-message").forEach((message) => {
+      const characters = Array.from(message.textContent);
+      message.replaceChildren(...characters.map((character, index) => {
+        const letter = document.createElement("span");
+        letter.className = "ticker-letter";
+        letter.textContent = character === " " ? "\u00a0" : character;
+        letter.style.setProperty("--letter-index", index);
+        return letter;
+      }));
+    });
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>

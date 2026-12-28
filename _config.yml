@@ -1,0 +1,11 @@
+title: ANTI DAMP PAINT NIG LTD
+description: Anti-damp coating solutions for homes and businesses in tropical and subtropical climates.
+url: https://www.antidamppaint.com
+baseurl: ""
+permalink: pretty
+markdown: kramdown
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LAUNCH_ROADMAP.md

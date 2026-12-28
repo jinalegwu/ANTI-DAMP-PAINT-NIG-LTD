@@ -30,16 +30,17 @@ ANTI DAMP PAINT NIG LTD is a premium paint manufacturing company specializing in
 - Tropical regions worldwide
 
 ## 🛠 Technology Stack
-- **Website**: Static HTML and CSS
+- **Website**: Jekyll, Liquid, HTML and CSS
 - **Hosting**: GitHub Pages
 - **Domain**: `www.antidamppaint.com`
+- **Dependencies**: GitHub Pages' preinstalled Jekyll environment; no additional packages required
 
 ## 📋 Project Status
 🔄 **Website MVP** - Initial public landing page; product information and contact details should be confirmed by the company.
 
 ## Getting Started
 
-The website is served from the repository root by GitHub Pages. In the repository, open **Settings → Pages** and choose **GitHub Actions** as the build and deployment source. After Pages is enabled, pushes to `main` deploy automatically through `.github/workflows/pages.yml`. The repository's Pages setting must be enabled by an account with the required GitHub permissions.
+The website source is built with Jekyll by `.github/workflows/pages.yml` and deployed to GitHub Pages. In the repository, open **Settings → Pages** and choose **GitHub Actions** as the build and deployment source. After Pages is enabled, pushes to `main` deploy automatically. The repository's Pages setting must be enabled by an account with the required GitHub permissions.
 
 ### Custom domain DNS
 

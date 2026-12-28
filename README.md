@@ -42,6 +42,24 @@ ANTI DAMP PAINT NIG LTD is a premium paint manufacturing company specializing in
 
 The website source is built with Jekyll by `.github/workflows/pages.yml` and deployed to GitHub Pages. In the repository, open **Settings → Pages** and choose **GitHub Actions** as the build and deployment source. After Pages is enabled, pushes to `main` deploy automatically. The repository's Pages setting must be enabled by an account with the required GitHub permissions.
 
+### Writing and updating blog posts
+
+The blog at `/blog/` is generated from Markdown files in `_posts/`. To publish or update an article, add or edit a post named `YYYY-MM-DD-short-title.md`. Start each post with front matter like this:
+
+```yaml
+---
+layout: post
+title: "Your article title"
+date: 2026-12-28
+author: ANTI DAMP PAINT NIG LTD
+categories:
+  - Wall care
+excerpt: "A short summary shown on the blog page."
+---
+```
+
+Write the article below the closing `---` using Markdown headings and paragraphs. Posts are listed newest first; updating a post's Markdown and pushing the change to `main` republishes the site.
+
 ### Custom domain DNS
 
 In Hostinger's DNS zone for `antidamppaint.com`, point `www` to `jinalegwu.github.io` with a CNAME record. To make the root domain work too, add these A records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`. Remove conflicting records, allow DNS to propagate, then enable HTTPS in the repository's Pages settings.

@@ -4,6 +4,12 @@ url: https://www.antidamppaint.com
 baseurl: ""
 permalink: pretty
 markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      permalink: /blog/:year/:month/:day/:title/
 exclude:
   - Gemfile
   - Gemfile.lock

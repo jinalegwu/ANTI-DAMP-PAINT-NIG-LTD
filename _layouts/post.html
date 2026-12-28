@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<article class="blog-post section-wrap">
+  <a class="blog-back-link" href="{{ '/blog/' | relative_url }}">← Back to the blog</a>
+  <header class="blog-post-header">
+    <p class="eyebrow eyebrow-green">{{ page.categories | first | default: "FIELD NOTES" | upcase }}</p>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="blog-post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      {% if page.author %}<span aria-hidden="true">·</span><span>{{ page.author | escape }}</span>{% endif %}
+    </p>
+  </header>
+  <div class="blog-post-content">
+    {{ content }}
+  </div>
+  <a class="blog-post-cta" href="mailto:contact@antidamppaint.com?subject=Anti-damp%20paint%20enquiry">Have a project question? Talk to our team <span aria-hidden="true">↗</span></a>
+</article>

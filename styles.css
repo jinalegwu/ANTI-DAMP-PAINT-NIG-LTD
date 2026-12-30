@@ -33,14 +33,14 @@ a { color: inherit; }
   display: inline-flex;
   align-items: center;
   gap: 11px;
-  font: 800 12px/1.15 "Manrope", sans-serif;
+  font: 800 14px/1.15 "Manrope", sans-serif;
   letter-spacing: .11em;
   text-decoration: none;
 }
 .brand small {
   display: block;
   margin-top: 4px;
-  font: 600 9px/1 "DM Sans", sans-serif;
+  font: 600 10px/1 "DM Sans", sans-serif;
   letter-spacing: .22em;
 }
 .brand-mark {
@@ -86,6 +86,7 @@ h1 {
   letter-spacing: -.065em;
 }
 h1 span { color: var(--lime); }
+.hero-content h1 .headline-final-l { font-size: .85em; }
 .hero-copy { max-width: 420px; margin-bottom: 31px; color: #d0ddd4; font-size: 15px; line-height: 1.75; }
 .button {
   min-height: 49px;
@@ -464,8 +465,8 @@ h2 { margin-bottom: 0; font-size: clamp(33px, 3.5vw, 46px); line-height: 1.1; le
   color: var(--green);
   background: var(--cream);
 }
-.brand-footer { font-size: 10px; }
-.brand-footer .brand-mark { width: 32px; height: 32px; font-size: 10px; }
+.brand-footer { font-size: 12px; }
+.brand-footer .brand-mark { width: 36px; height: 36px; font-size: 12px; }
 .site-footer > p, .copyright { margin: 0; color: #77827b; font-size: 10px; }
 
 @media (max-width: 760px) {
@@ -501,7 +502,7 @@ h2 { margin-bottom: 0; font-size: clamp(33px, 3.5vw, 46px); line-height: 1.1; le
   .site-footer > p { order: 3; width: 100%; }
 }
 @media (max-width: 430px) {
-  .brand { gap: 7px; font-size: 9px; }
+  .brand { gap: 7px; font-size: 10px; }
   .brand-mark { width: 31px; height: 31px; }
   nav { gap: 10px; }
   nav a { font-size: 10px; }

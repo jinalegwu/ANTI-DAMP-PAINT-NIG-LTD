@@ -3,8 +3,41 @@ layout: default
 title: ANTI DAMP PAINT NIG LTD | Damp Protection for Every Space
 description: Explore ADC20 and ADC70 anti-damp coatings from ANTI DAMP PAINT NIG LTD, serving homes and businesses in Nigeria and beyond.
 ---
+<style>
+  .hero-company-name {
+    display: block;
+    width: fit-content;
+    margin: 0 0 24px;
+    color: var(--lime);
+    font: 900 clamp(28px, 3.5vw, 42px)/1.05 "Manrope", sans-serif;
+    letter-spacing: -.055em;
+    text-shadow: 0 2px 0 #09251f, 0 5px 0 #09251f, 0 10px 24px #071e1980;
+    transform-origin: left center;
+    animation: company-fly-out 2.4s cubic-bezier(.2, .75, .25, 1) infinite;
+  }
+  .hero-company-name small {
+    display: block;
+    margin-top: 5px;
+    font-size: .48em;
+    letter-spacing: .2em;
+  }
+  @keyframes company-fly-out {
+    0%, 100% {
+      transform: perspective(500px) translate3d(0, 0, 0) rotateX(0) scale(1);
+      text-shadow: 0 2px 0 #09251f, 0 5px 0 #09251f, 0 10px 24px #071e1980;
+    }
+    45%, 65% {
+      transform: perspective(500px) translate3d(0, -12px, 48px) rotateX(-8deg) rotateY(3deg) scale(1.13);
+      text-shadow: 0 3px 0 #09251f, 0 8px 0 #09251f, 0 20px 34px #071e19b3;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-company-name { animation: none; }
+  }
+</style>
 <section class="hero" id="home">
   <div class="hero-content">
+    <p class="hero-company-name">ANTI DAMP PAINT<small>NIG LTD</small></p>
     <p class="eyebrow">DAMP CONTROL, BUILT FOR THE CLIMATE</p>
     <h1>APPROVED PROFESSIONA<span class="headline-final-l">L</span> DAMPNESS SOLUTIONS IN NIGERIA</h1>
     <p class="hero-copy">Discover anti-damp coating solutions designed for homes and businesses in tropical and subtropical climates.</p>

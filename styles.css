@@ -37,11 +37,19 @@ a { color: inherit; }
   letter-spacing: .11em;
   text-decoration: none;
 }
-.brand small {
+.brand-name {
+  display: inline-block;
+  font-weight: 900;
+  -webkit-text-stroke: .4px currentColor;
+  transform-origin: center;
+  animation: brand-lift 2.8s cubic-bezier(.2, .7, .25, 1) infinite;
+}
+.brand-name small {
   display: block;
   margin-top: 4px;
   font: 600 10px/1 "DM Sans", sans-serif;
   letter-spacing: .22em;
+  -webkit-text-stroke: 0;
 }
 .brand-mark {
   width: 37px;
@@ -157,6 +165,16 @@ h1 span { color: var(--lime); }
   32% { transform: translateY(-12px) rotate(-7deg) scale(1.16); }
   58% { transform: translateY(3px) rotate(4deg) scale(.94); }
   78% { transform: translateY(-5px) rotate(-2deg) scale(1.06); }
+}
+@keyframes brand-lift {
+  0%, 100% {
+    transform: perspective(500px) translate3d(0, 0, 0) rotateX(0) scale(1);
+    text-shadow: 0 1px 0 currentColor;
+  }
+  42%, 62% {
+    transform: perspective(500px) translate3d(0, -5px, 12px) rotateX(-5deg) scale(1.04);
+    text-shadow: 0 2px 0 currentColor, 0 8px 14px #071e1940;
+  }
 }
 .hero-art {
   position: relative;
@@ -330,7 +348,6 @@ h1 span { color: var(--lime); }
 .blog-hero-copy h1 { margin-bottom: 18px; font-size: clamp(42px, 5vw, 66px); }
 .blog-hero-copy h1 span { color: var(--lime); }
 .blog-hero-copy > p:not(.eyebrow) { max-width: 420px; margin-bottom: 26px; color: #d0ddd4; font-size: 15px; line-height: 1.75; }
-.blog-hero-art { justify-self: end; }
 .blog-listing { padding-top: 85px; padding-bottom: 90px; }
 .blog-listing-heading {
   margin-bottom: 36px;
@@ -518,7 +535,7 @@ h2 { margin-bottom: 0; font-size: clamp(33px, 3.5vw, 46px); line-height: 1.1; le
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .ticker-track, .ticker-letter, .paint-bucket { animation: none; }
+  .ticker-track, .ticker-letter, .paint-bucket, .brand-name { animation: none; }
   .ticker-sequence:nth-child(2) { display: none; }
   .ticker-sequence { flex-wrap: wrap; justify-content: center; white-space: normal; }
 }

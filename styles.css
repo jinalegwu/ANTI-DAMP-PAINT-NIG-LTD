@@ -94,7 +94,7 @@ h1 {
   letter-spacing: -.065em;
 }
 h1 span { color: var(--lime); }
-.hero-content h1 .headline-final-l { font-size: .85em; }
+.hero-content h1 .headline-final-l { font-size: 1em; }
 .hero-copy { max-width: 420px; margin-bottom: 31px; color: #d0ddd4; font-size: 15px; line-height: 1.75; }
 .button {
   min-height: 49px;
